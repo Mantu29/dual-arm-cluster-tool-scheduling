@@ -1,0 +1,9 @@
+# Runtime dependencies for the cluster-tool scheduler.
+# Install with:  pip install -r requirements.txt
+#
+# openpyxl is required: pandas uses it to read the .xlsx instance workbook.
+# numpy is pulled in automatically as a pandas dependency.
+
+pandas>=1.3
+openpyxl>=3.0
+matplotlib>=3.4
